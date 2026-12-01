@@ -1,0 +1,38 @@
+{
+  "name": "deskmate-pet",
+  "version": "1.0.0",
+  "description": "바탕화면 위에 사진·GIF·영상 펫을 띄우는 데스크메이트",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^33.4.11",
+    "electron-builder": "^25.0.0"
+  },
+  "build": {
+    "appId": "com.example.deskmate",
+    "productName": "Momonga",
+    "files": [
+      "main.js",
+      "preload.js",
+      "index.html",
+      "assets/**"
+    ],
+    "mac": {
+      "target": "dmg",
+      "extendInfo": {
+        "CFBundleDisplayName": "모몽가",
+        "CFBundleName": "모몽가"
+      }
+    },
+    "win": {
+      "target": "nsis"
+    },
+    "icon": "assets/app-icon.png"
+  },
+  "allowScripts": {
+    "electron@33.4.11": true
+  }
+}
