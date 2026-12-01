@@ -349,7 +349,7 @@ function addDefault(){
     p=create({x:rnd(innerWidth*0.2,innerWidth*0.7),size:200,facing:'r',roam:false,follow:false,sprites:{idle:{url:h+'ha-idle.gif'},cry:{url:h+'ha-cry.gif'},held:{url:h+'ha-cry.gif'}}});
   }else{
     var c='assets/';
-    p=create({x:rnd(innerWidth*0.2,innerWidth*0.7),size:200,facing:'r',sprites:{idle:{url:c+'cie-idle.gif'},walk:{url:c+'cie-walk.gif'},cry:{url:c+'cie-cry.gif'},held:{url:c+'cie-help.gif'}}});
+    p=create({x:rnd(innerWidth*0.2,innerWidth*0.7),size:200,facing:'r',sprites:{idle:{url:c+'cie-idle.gif'},walk:{url:c+'cie-walk.gif'},cry:{url:c+'cie-cry.webp'},held:{url:c+'cie-help.gif'}}});
   }
   defToggle++;
   select(p);save(p);updToast();
@@ -595,7 +595,7 @@ ready.then(function(){
 <script id="chiikawa-dual-idle-patch">
 (function(){
   var idleA = "assets/cie-idle.gif";
-  var idleB = "assets/cie-idle2.gif";
+  var idleB = "assets/cie-idle.gif";
   var idx = 0;
 
   setInterval(function(){
